@@ -1,0 +1,13 @@
+<h1>AI Cover Letter Generator</h1>
+
+<%= form_with url: generate_cover_letter_path do |f| %>
+
+  <%= text_area_tag :job_description %>
+
+  <%= text_area_tag :skills %>
+
+  <%= text_field_tag :experience %>
+
+  <%= submit_tag "Generate" %>
+
+<% end %>

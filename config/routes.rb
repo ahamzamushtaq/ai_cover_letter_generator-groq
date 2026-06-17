@@ -1,4 +1,7 @@
 Rails.application.routes.draw do
+  get 'pages/index'
+  post "/generate_cover_letter",
+  to: "cover_letters#create"
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 
   # Reveal health status on /up that returns 200 if the app boots with no exceptions, otherwise 500.
